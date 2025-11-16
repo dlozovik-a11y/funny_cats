@@ -1,0 +1,10 @@
+doctype html
+html
+  head
+    title= title
+  body
+    h1= title
+    if cat_url
+      img(src=cat_url, alt="Cat Image", width="500")
+    else
+      p= "No cat image available"
